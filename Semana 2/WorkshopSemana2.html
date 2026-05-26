@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workshop Semana 2</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            color: #333;
+        }
+
+        .site-header {
+            display: flex;
+            justify-content: start;
+            align-items: center;
+            flex-direction: row;
+            padding: 12px 20px;
+            background-color: #1a3a6b;
+            border-bottom: 3px solid #e07820;
+            gap: 20px;
+        }
+
+        .site-header img {
+            width: 80px;
+            height: 80px;
+            background: white;
+            border-radius: 6px;
+            padding: 4px;
+        }
+
+        .search-form {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .search-fieldset {
+            border: none;
+            padding: 0;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .search-fieldset label {
+            font-size: 14px;
+            color: #c8d8f0;
+        }
+
+        .search-fieldset input {
+            padding: 6px 10px;
+            border: 1px solid #4a72b0;
+            border-radius: 4px;
+            font-size: 14px;
+            background: #f0f5ff;
+        }
+
+        .search-btn {
+            padding: 6px 14px;
+            background-color: #e07820;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .search-btn:hover {
+            background-color: #c06010;
+        }
+
+        .page-layout {
+            display: flex;
+            gap: 0;
+            min-height: calc(100vh - 130px);
+        }
+
+        .sidebar-filters {
+            display: flex;
+            flex-direction: column;
+            justify-content: start;
+            align-items: start;
+            width: 200px;
+            padding: 16px;
+            background-color: #2563b8;
+            border-right: 1px solid #1a4a90;
+        }
+
+        .sidebar-filters h2 {
+            font-size: 16px;
+            margin-bottom: 10px;
+            color: #ffffff;
+        }
+
+        .sidebar-filters ul {
+            list-style: none;
+        }
+
+        .sidebar-filters li {
+            margin-bottom: 6px;
+        }
+
+        .sidebar-filters a {
+            text-decoration: none;
+            color: #c8deff;
+            font-size: 14px;
+        }
+
+        .sidebar-filters a:hover {
+            color: #ffffff;
+            text-decoration: underline;
+        }
+
+        .main-content {
+            flex: 1;
+            padding: 20px;
+            background-color: #eaf1fb;
+        }
+
+        .main-article h1 {
+            font-size: 22px;
+            margin-bottom: 12px;
+            color: #1a3a6b;
+        }
+
+        .main-article p {
+            font-size: 15px;
+            color: #444;
+            line-height: 1.6;
+        }
+
+        .sidebar-related {
+            width: 200px;
+            padding: 16px;
+            background-color: #e07820;
+            border-left: 1px solid #c06010;
+        }
+
+        .sidebar-related h2 {
+            font-size: 16px;
+            margin-bottom: 10px;
+            color: #ffffff;
+        }
+
+        .sidebar-related ul {
+            list-style: none;
+        }
+
+        .sidebar-related li {
+            margin-bottom: 6px;
+        }
+
+        .sidebar-related a {
+            text-decoration: none;
+            color: #fff3e0;
+            font-size: 14px;
+        }
+
+        .sidebar-related a:hover {
+            color: #ffffff;
+            text-decoration: underline;
+        }
+
+        .site-footer {
+            padding: 12px 20px;
+            background-color: #1a3a6b;
+            border-top: 3px solid #e07820;
+            text-align: center;
+            font-size: 13px;
+            color: #c8d8f0;
+        }
+    </style>
+</head>
+<body>
+    <header class="site-header">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Logo_Universidad_T%C3%A9cinca_Nacional_%28Costa_Rica%29.svg/1280px-Logo_Universidad_T%C3%A9cinca_Nacional_%28Costa_Rica%29.svg.png" alt="Logo UTN">
+        <form method="get" class="search-form">
+            <fieldset class="search-fieldset">
+                <label for="search">Buscar</label>
+                <input type="search" name="search" id="search" placeholder="Buscar contenido…">
+            </fieldset>
+            <button type="submit" class="search-btn">Buscar</button>
+        </form>
+    </header>
+
+    <div class="page-layout">
+        <aside class="sidebar-filters" aria-label="Filtros">
+            <h2>Filtros</h2>
+            <ul>
+                <li><a href="#">HTML5</a></li>
+                <li><a href="#">CSS3</a></li>
+                <li><a href="#">JavaScript</a></li>
+                <li><a href="#">Semántica Web</a></li>
+            </ul>
+        </aside>
+
+        <main class="main-content">
+            <article class="main-article">
+                <h1>Estructura Semántica con HTML5</h1>
+                <p>El marcado semántico permite que los navegadores y motores de búsqueda comprendan el significado real del contenido. Usar etiquetas como <strong>main</strong>, <strong>article</strong> o <strong>aside</strong> mejora la accesibilidad y el posicionamiento web.</p>
+            </article>
+        </main>
+
+        <aside class="sidebar-related" aria-label="Contenido relacionado">
+            <h2>Relacionados</h2>
+            <ul>
+                <li><a href="#">Accesibilidad web</a></li>
+                <li><a href="#">SEO y semántica</a></li>
+                <li><a href="#">WAI-ARIA</a></li>
+            </ul>
+        </aside>
+    </div>
+
+    <footer class="site-footer">© UTN 2026</footer>
+</body>
+</html>
